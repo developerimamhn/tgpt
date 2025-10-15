@@ -73,8 +73,8 @@ const Header = () => {
       );
     }, []);
     return (
-        <div className='relative overflow-hidden'>
-          <svg className="w-full absolute top-0 left-0" viewBox="0 0 1745 1015" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <div className='relative overflow-hidden sm:h-screen'>
+          <svg className="w-full absolute top-0 left-0 animate-spin"  style={{ animationDuration: "60s", animationTimingFunction: "linear" }} viewBox="0 0 1745 1015" fill="none" xmlns="http://www.w3.org/2000/svg">
 <circle cx="1390.03" cy="374.948" r="1.21175" fill="white" fill-opacity="0.1"/>
 <circle cx="308.704" cy="643.275" r="1.21175" fill="white" fill-opacity="0.3"/>
 <circle cx="1188.04" cy="607.895" r="1.21175" fill="white" fill-opacity="0.6"/>
@@ -470,11 +470,11 @@ const Header = () => {
 <path d="M379.018 503.339L379.275 504.293L380.23 504.55L379.275 504.807L379.018 505.762L378.761 504.807L377.807 504.55L378.761 504.293L379.018 503.339Z" fill="white" fill-opacity="0.8"/>
 <path d="M400.172 829.04L400.429 829.995L401.383 830.252L400.429 830.509L400.172 831.464L399.915 830.509L398.96 830.252L399.915 829.995L400.172 829.04Z" fill="white" fill-opacity="0.1"/>
 <path d="M944.955 142.467L945.212 143.421L946.167 143.678L945.212 143.935L944.955 144.89L944.698 143.935L943.743 143.678L944.698 143.421L944.955 142.467Z" fill="white" fill-opacity="0.15"/>
-</svg>
+          </svg>
 
-            <Image className="w-3/6 absolute top-0 left-0" src={largecomet} alt="largecomet...."/>
-            <Image className="w-3/6 absolute top-0 right-0" src={largecomet1} alt="largecomet1...."/>
-            <Image className="w-2/5 absolute top-0 left-1/2 -translate-x-1/2" src={Div} alt="Div...."/>
+            <Image className="w-3/6 absolute top-0 left-0 pointer-events-none select-none" src={largecomet} alt="largecomet...."/>
+            <Image className="w-3/6 absolute top-0 right-0 pointer-events-none select-none" src={largecomet1} alt="largecomet1...."/>
+            <Image className="w-2/5 absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none select-none" src={Div} alt="Div...."/>
             <svg className="w-full container mx-auto absolute top-[7%] left-1/2 -translate-x-1/2" viewBox="0 0 1350 610" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M612.8 527.266C654.194 526.382 695.617 526.378 737.012 527.254" stroke="white" stroke-opacity="0.2" stroke-width="0.5" stroke-miterlimit="10"/>
             <path d="M489 446C612.747 441.341 737.251 441.333 861 445.979" stroke="white" stroke-opacity="0.2" stroke-width="0.5" stroke-miterlimit="10"/>

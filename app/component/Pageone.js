@@ -104,7 +104,7 @@ const Pageone = () => {
                   </div>
                 <div ref={acquireRef} className='col-span-12 sm:col-span-7 flex items-center '>
                   <div className='grid grid-cols-1 sm:grid-cols-2 grid-rows-1 sm:grid-rows-2 gap-[13px] sm:gap-[14px] md:gap-[15px] lg:gap-[16px] xl:gap-[20px] 2xl:gap-[24px]'>
-                    <div className='col-span-1 row-span-2 relative borderingandpadding !bg-[#010214] overflow-hidden justify-between'>
+                    <div className='col-span-1 row-span-2 relative borderingandpadding !bg-[#0a0a0a] overflow-hidden justify-between'>
                       <Image className='absolute top-0 right-0' src={linerone} alt='Loading...'/>
                       <Image className='w-8/10 mx-auto' src={numbeingss} alt='Loading...'/>
                       <div className='pl-[14px] sm:pl-[15px] md:pl-[16px] lg:pl-[20px] xl:pl-[24px] 2xl:pl-[32px] pb-[14px] sm:pb-[15px] md:pb-[16px] lg:pb-[20px] xl:pb-[24px] 2xl:pb-[32px]'>
@@ -112,16 +112,15 @@ const Pageone = () => {
                         <p className='Tradealltypinws text-[11px] sm:text-[12px] md:text-[13px] lg:text-[14px] xl:text-[15px] 2xl:text-[16px]'>Trade all types of AI commodities and agent tokens from <br/> Solana&apos;s largest marketplaces, all in one place.</p>
                       </div>
                     </div>
-                    <div className='col-span-1 row-span-1 relative borderingandpadding !bg-[#010214] overflow-hidden justify-between'>
-                      {/* <Image className='absolute top-0 right-0 z-[1]' src={linerone} alt='Loading...'/> */}
-                      <Image className='w-5/10 mx-auto contrast-94 absolute top-0 right-0 z-0' src={onetime} alt='Loading...'/>
+                    <div className='col-span-1 row-span-1 relative borderingandpadding !bg-[#0a0a0a] overflow-hidden justify-between'>
+                      <Image className='w-5/10 mx-auto contrast-92 absolute top-0 right-0 z-0' src={onetime} alt='Loading...'/>
                       <Image className='w-4/10 mx-auto brightness-100 opacity-0' src={onetime} alt='Loading...'/>
                       <div className='relative z-[1] pl-[14px] sm:pl-[15px] md:pl-[16px] lg:pl-[20px] xl:pl-[24px] 2xl:pl-[32px] pb-[14px] sm:pb-[15px] md:pb-[16px] lg:pb-[20px] xl:pb-[24px] 2xl:pb-[32px]'>
                         <h3 className='numberingtest text-[14px] sm:text-[15px] md:text-[16px] lg:text-[20px] xl:text-[24px] 2xl:text-[28px] pb-[10px] sm:pb-[11px] md:pb-[12px]'>AI Market</h3>
                         <p className='Tradealltypinws text-[11px] sm:text-[12px] md:text-[13px] lg:text-[14px] xl:text-[15px] 2xl:text-[16px]'>Your one stop access to the entire ecosystem.</p>
                       </div>
                     </div>
-                    <div className='col-span-1 row-span-1 relative borderingandpadding !bg-[#010214] overflow-hidden justify-between'>
+                    <div className='col-span-1 row-span-1 relative borderingandpadding !bg-[#0a0a0a] overflow-hidden justify-between'>
                       {/* <Image className='absolute top-0 right-0' src={linerone} alt='Loading...'/> */}
                       <Image className='w-5/10 mx-auto absolute top-0 right-0 z-0' src={towtime} alt='Loading...'/>
                       <Image className='w-4/10 mx-auto brightness-100 opacity-0' src={towtime} alt='Loading...'/>
@@ -132,7 +131,7 @@ const Pageone = () => {
                     </div>
                   </div>
                 </div>
-                <div className='flex items-center justify-between relative borderingandpadding !bg-[#010214] overflow-hidden mt-[13px] sm:mt-[14px] md:mt-[15px] lg:mt-[16px] xl:mt-[20px] 2xl:mt-[24px]'>
+                <div className='flex items-center justify-between relative borderingandpadding !bg-[#0a0a0a] overflow-hidden mt-[13px] sm:mt-[14px] md:mt-[15px] lg:mt-[16px] xl:mt-[20px] 2xl:mt-[24px]'>
                       {/* <Image className='absolute top-0 right-0 z-[1]' src={linerone} alt='Loading...'/> */}
                       {/* <Image className='w-5/10 mx-auto contrast-94 absolute top-0 right-0 z-0' src={threetimes} alt='Loading...'/> */}
                       <div className='relative z-[1] pl-[14px] sm:pl-[15px] md:pl-[16px] lg:pl-[20px] xl:pl-[24px] 2xl:pl-[32px] py-[25px]'>
@@ -145,7 +144,7 @@ const Pageone = () => {
                             Launch Now &#8594;
                         </button>
                       </div>
-                      <Image className='w-4/10 mx-full' src={threetimes} alt='Loading...'/>
+                      <Image className='w-4/10 mx-full contrast-92' src={threetimes} alt='Loading...'/>
                     </div>
                 </div>
               </div>
